@@ -1,7 +1,7 @@
 # low-power-clap-triggered-analog-circuit
-Fully analog, low-power double-clap detection circuit optimized for minimal component count. Employs a 555-timer-based edge-triggering technique to suppress multiple triggers from a single clap and ensure reliable two-clap activation, targeted for battery-powered key-tag devices. Verified using LTspice simulation.
+Fully analog, low-power double-clap detection circuit optimized for minimal component count. Employs a 555-timer-based edge-triggering technique to suppress multiple triggers from a single clap and ensure reliable two-clap activation, targeted for battery-powered key-tag devices. Verified using proteus simulation.
 
-This repository contains the design and LTspice simulation of a fully analog, low-power clap-triggered circuit intended for key-tag applications. The design focuses on minimal component count and low power consumption.
+This repository contains the design and proteus simulation of a fully analog, low-power clap-triggered circuit intended for key-tag applications. The design focuses on minimal component count and low power consumption.
 
 ## Design Objective
 - Detect **two consecutive claps** (double-clap)
@@ -21,16 +21,17 @@ This repository contains the design and LTspice simulation of a fully analog, lo
 ## Key Features
 - Fully analog implementation
 - Edge-triggering to suppress false multiple triggers
-- Designed and verified using **LTspice**
+- Designed and verified using **proteus**
 - Suitable for compact, battery-powered key-tag devices
 
 ## Files
-- `.asc` LTspice schematic
+- `.asc`  schematic
 - Simulation waveforms
-- Design notes (calculations/explanations)
+- PCB layout
+- Outputs
 
 ## Tools Used
-- LTspice
+- Proteus
 
 ## Author
 Milan Galahitiyawa
